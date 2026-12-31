@@ -1,4 +1,6 @@
-# Three Block War
+# Limit of Advance
+
+Bis Version 1.3 hieß das Spiel „Three Block War“.
 
 Taktikspiel im Häuserkampf in Echtzeit, allein oder zu mehreren. Du zeichnest deinen Auftrag auf die Karte, deine Trupps führen ihn aus: Rot greift an, Blau hält, Grün verbarrikadiert.
 
